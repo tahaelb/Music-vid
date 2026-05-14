@@ -1,8 +1,9 @@
-Package: com.taha.melodyrecord
-Name: MelodyRecord
+Package: com.tahaelb.musicvid
+Name: Music-vid
 Depends: mobilesubstrate
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Description: Record video while playing music on iOS 16.
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: Record video while playing music.
+Maintainer: Taha
 Author: Taha
 Section: Tweaks
