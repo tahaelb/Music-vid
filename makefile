@@ -5,7 +5,8 @@ include $(THEOS)/makefiles/common.mk
 
 TWEAK_NAME = Music-vid
 
-Music-vid_FILES = Music-Vid.m
+Music-vid_FILES = Tweak.x
 Music-vid_CFLAGS = -fobjc-arc
+Music-vid_FRAMEWORKS = AVFoundation
 
 include $(THEOS_MAKE_PATH)/tweak.mk
